@@ -1,0 +1,5 @@
+node_modules/
+out/
+public/narration/*.mp3
+public/ambient.wav
+.DS_Store

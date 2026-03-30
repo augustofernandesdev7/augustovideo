@@ -1,0 +1,27 @@
+{
+  "name": "augustovideo",
+  "version": "1.0.0",
+  "description": "Professional Remotion video template with per-scene narration sync and PCM SFX",
+  "scripts": {
+    "start": "remotion studio",
+    "render": "remotion render MyVideo out/video-16x9.mp4",
+    "render:916": "remotion render MyVideo-916 out/video-9x16.mp4",
+    "render:all": "npm run render && npm run render:916",
+    "generate:narration": "node scripts/generate-narration.js",
+    "generate:sfx": "node scripts/generate-sfx.js",
+    "setup": "npm run generate:sfx && npm run generate:narration"
+  },
+  "dependencies": {
+    "remotion": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "msedge-tts": "^1.3.4",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
